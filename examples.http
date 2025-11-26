@@ -1,0 +1,25 @@
+### API Baylaes - Exemplos de Requisições
+
+### 1. Iniciar sessão WhatsApp
+POST http://localhost:3000/session/start
+Content-Type: application/json
+
+### 2. Verificar status da sessão
+GET http://localhost:3000/session/status
+
+### 3. Enviar mensagem de cobrança
+POST http://localhost:3000/send
+Content-Type: application/json
+
+{
+  "phoneNumber": "5511999999999",
+  "message": "Olá! Esta é uma mensagem de cobrança. 💰\n\nPor favor, entre em contato para regularizar sua situação."
+}
+
+### 4. Ver logs
+GET http://localhost:3000/logs
+
+### 5. Fazer logout
+POST http://localhost:3000/logout
+Content-Type: application/json
+
